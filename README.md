@@ -1,1 +1,1 @@
-# .github
+https://ethiodeploy.com/dashboard/medrasaacademy-mgt-ystem/deployments/cmxm93dsg0p4101nz1zfc6jto# .github
